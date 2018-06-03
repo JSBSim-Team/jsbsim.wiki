@@ -4,6 +4,6 @@ The aircraft models included in this project and distribution do not include any
 
 Likewise, no proprietary code is included. All code included within JSBSim has been developed on a volunteer basis using publicly available information, and is often directly linked to a particular textbook, for educational reference.
 
-[[Propeller moments]]
+[[Moments applied by a propeller to an aircraft]]
 
 [[Simplex Trim Roundtable]]
