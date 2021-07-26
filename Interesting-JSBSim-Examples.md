@@ -48,3 +48,28 @@ percent or less.
 
 ### [An Open Source Flight Dynamics Model and IMU Signal Simulator](https://www.ion.org/publications/abstract.cfm?articleID=15730)
 The offline development, validation and verification of the software for an airborne strapdown inertial navigation system (SINS) requires that the simulation of the inertial measurement unit (IMU) be based on representative flight dynamics data. This paper presents our efforts to combine an existing, popular and open-source flight dynamics model (FDM) with an IMU simulator we developed for the purpose of such work. We will show how it is possible to use the FDM and IMU simulator to develop, evaluate and improve SINS software. This development also allows for validation and verification of the end software product.
+
+### [Characterization of Derived Angle-of-Attack and Sideslip Angle Algorithms Using Monte Carlo and Piloted Simulation](http://dlb.isrc.ac.ir:8080/xmlui/bitstream/handle/isrc/1649814/6.2017-4059.pdf?sequence=1)
+Proper exploitation of derived angle-of-attack and sideslip angle from low cost Attitude
+Heading Reference System sensors found in General Aviation aircraft is a candidate solution
+for improving flight safety. This approach uses equations for angle-of-attack and sideslip
+angle that are solved onboard in real-time, using state data and information provided by
+Attitude Heading Reference System sensors. These equations are a function of vehicle
+parameters and stability and control derivatives, in addition to the angular displacement
+and angular rate sensor outputs. This work evaluates the feasibility of derived angle-ofattack and sideslip angle for General Aviation for use cases of pilot displays, envelope
+protection, and fly-by-wire flight control systems. The aircraft considered are Part 23
+aircraft such as Cessna 172 and light jets. Standard angle-of-attack and sideslip angle
+equations are implemented in a nonlinear six degree-of-freedom simulation model of the
+Cessna 172, and the Attitude Heading Reference System is modeled on a generic type
+found in General Aviation aircraft. The Cessna 172 simulator is flown by evaluation pilots
+for the purpose of recording pilot input commands during the approach and landing flight
+phase. The pilot inputs are then used in a non real-time Monte Carlo flight simulation
+of the Cessna 172 that evaluates the effect of modeling uncertainties and sensor noise on
+derived angle-of-attack and sideslip angle. Monte Carlo cases of 10,000 and 100,000 runs are
+evaluated. Results presented in the paper show the allowable bounds on aircraft model
+parameter uncertainties such as stability and control derivatives, in addition to sensor noise
+levels, that produce usable derived angle-of-attack and sideslip angle values from low cost
+Attitude Heading Reference System sensors. It is expected that these results will be used
+for recommended minimum performance standards for the algorithm and Attitude Heading
+Reference System devices, in addition to the criteria for each use case when using Attitude
+Heading Reference Systems that can be codified into a standard or a circular.
