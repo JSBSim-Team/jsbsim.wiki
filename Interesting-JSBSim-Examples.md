@@ -17,10 +17,13 @@ JSBSim has been used in a number of applications based on reinforcement learning
 Teams developed AI based fighter 'pilots/agents' with the winning team's agent beating a human fighter pilot 5-0 in mock air-combat. [Youtube Video](https://www.youtube.com/watch?v=IOJhgC1ksNU) 
 
 ### [Autonomous Control of Simulated Fixed Wing Aircraft using Deep Reinforcement Learning](https://purehost.bath.ac.uk/ws/portalfiles/portal/216919613/Rennie_Gordon.pdf)
-MSc by Gordon Rennie.
+MSc thesis by Gordon Rennie.
 
 ### [JSBSim Aircraft Simulator for Open AI Gym Environment](https://github.com/galleon/gym-jsbsim)
 This project aims at creating realistic open AI GYM environments using the open source Flight Dynamic Model JSBSim. Our work is initially based on Gordon Rennie's repository on which we made several modifications.
+
+### [Simulated Fixed-Wing Aircraft Attitude Control using Reinforcement Learning Methods](https://hammer.purdue.edu/articles/thesis/Simulated_Fixed-Wing_Aircraft_Attitude_Control_using_Reinforcement_Learning_Methods/17156267/1?file=31720334)
+MSc thesis by David Richter.
 
 # Published Papers
 
